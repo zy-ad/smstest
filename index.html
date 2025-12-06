@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تسجيل الدخول بالجوال</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="title">تسجيل الدخول بالجوال</h2>
+
+      <!-- إدخال رقم الجوال -->
+      <div id="phone-section" class="input-section active">
+        <input
+          type="text"
+          id="phoneNumber"
+          placeholder="05xxxxxxxx أو 9665xxxxxxxx"
+          class="input-field"
+        />
+        <div id="recaptcha-container"></div>
+        <button id="sendCode" class="btn">إرسال الرمز</button>
+      </div>
+
+      <!-- إدخال الرمز السداسي -->
+      <div id="code-section" class="input-section">
+        <input
+          type="text"
+          id="verificationCode"
+          placeholder="أدخل الرمز السداسي"
+          class="input-field code-input"
+        />
+        <button id="verifyCode" class="btn">تحقق</button>
+      </div>
+
+      <!-- إشعارات -->
+      <div id="status" class="status"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
